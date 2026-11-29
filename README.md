@@ -1,1 +1,2 @@
-# tau-research
+# Eliminating Values from Ramanujan's tau
+The code here is used to reduce the number of cases for prime values of Ramanujan's tau function, and then eliminate them. This involves employing congruence checking to see what the input into the tau function must be, Fibonacci-type sequence methods from Dembner-Jain, the linear forms bound method employed by Dembner-Jain, and solving Thue equations arising from other methods.
