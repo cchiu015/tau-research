@@ -44,6 +44,6 @@ l_and_d = [(-1319,659),(1381,23),(-1609,23),(1789,179),(1801,53),
 # order in terms of size of d
 ordered_pairs = sorted(l_and_d, key=lambda x: x[1])
 # solve thue eqns for ordered pairs
-for pair in ordered_pairs[:5]:
+for pair in ordered_pairs[4:]:
     print(pair)
     print(solve_thue(pair[0],pair[1],True))

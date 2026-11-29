@@ -50,7 +50,7 @@ l_and_d = [(-_sage_const_1319 ,_sage_const_659 ),(_sage_const_1381 ,_sage_const_
 # order in terms of size of d
 ordered_pairs = sorted(l_and_d, key=lambda x: x[_sage_const_1 ])
 # solve thue eqns for ordered pairs
-for pair in ordered_pairs[:_sage_const_5 ]:
+for pair in ordered_pairs[_sage_const_4 :]:
     print(pair)
     print(solve_thue(pair[_sage_const_0 ],pair[_sage_const_1 ],True))
 
